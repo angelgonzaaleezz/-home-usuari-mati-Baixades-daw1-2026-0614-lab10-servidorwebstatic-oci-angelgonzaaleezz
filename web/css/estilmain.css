@@ -1,0 +1,757 @@
+
+@font-face {
+    font-family: 'Azonix';
+    src: url('../fonts/Azonix.otf') format('opentype');
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+
+header {
+    display: flex;
+    background-color: #ffc9c9;
+    border-radius: 10px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+nav img {
+    width: 85px;
+    height: 85px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+    flex-wrap: wrap;
+    padding: 0;
+    margin-left: 35px;
+}
+
+nav ul li {
+    color: #155a94;
+    font-family: 'League Spartan', sans-serif;
+    font-weight: bold;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.selec {
+    color: #104c80;
+    text-decoration: underline;
+    text-decoration-thickness: 5px;
+}
+
+/* Encapçalaments */
+
+body h1 {
+    font-size: 43px;
+    font-family: 'League Spartan', sans-serif;
+    color: #da5959;
+    margin: 15px 0 25px 0;
+}
+
+body h2 {
+    color: #da5959;
+    font-family: 'League Spartan', sans-serif;
+    margin-left: 40px;
+    font-size: 43px;
+}
+
+body h2.nomarg {
+    margin-top: 0;
+    line-height: 1;
+}
+
+.titol-inici {
+    font-size: 65px;
+    font-family: 'Azonix', sans-serif;
+    color: #b94a4a;
+    margin: 35px 0 0 40px;
+    line-height: 1.5;
+}
+
+.logo-gemma {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    color: #1971c2;
+    letter-spacing: 0.5px;
+    margin-left: 40px;
+}
+
+.logo-gemma .inicial {
+    color: #b94a4a;
+    font-size: 1.35em;
+    font-weight: 400;
+}
+
+/* Footer */
+
+footer {
+    background-color: #ffc9c9;
+    margin-top: auto;
+    padding: 15px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    color: #155a94;
+    font-family: 'League Spartan', sans-serif;
+    font-size: 14px;
+}
+
+footer ul {
+    margin: 0;
+    padding: 0;
+}
+
+footer ul li {
+    list-style: none;
+    padding: 0;
+    height: 18px;
+    line-height: 18px;
+    margin: 5px 0;
+}
+
+footer a {
+    color: #155a94;
+    margin-top: 10px;
+}
+
+.redes {
+    display: flex;
+    margin: 5px;
+    color: #155a94;
+    align-items: center;
+    gap: 10px;
+    font-family: 'League Spartan', sans-serif;
+    font-size: 14px;
+}
+
+.xxss_img img {
+    display: block;
+    height: 18px;
+    width: 18px;
+    margin: 5px 0;
+}
+
+.direcc {
+    font-style: normal;
+}
+
+.direcc p {
+    text-align: right;
+    font-size: 14px;
+    color: #155a94;
+    font-family: 'League Spartan', sans-serif;
+    line-height: 23px;
+    margin: 5px 0 0 0;
+    font-weight: normal;
+}
+
+/* Pàgina d'inici */
+
+.indexao {
+    margin-left: 40px;
+    margin-top: 35px;
+    color: #1971c2;
+    font-family: 'League Spartan', sans-serif;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.indexao a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.principal {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding-right: 40px;
+}
+
+.text-inici {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Galeria de fotos */
+
+.galeria {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.fila {
+    display: flex;
+    gap: 10px;
+}
+
+.galeria img {
+    height: 190px;
+    min-width: 0;
+    width: 0;
+    object-fit: cover;
+    border-radius: 22px;
+}
+
+.fila:first-child img:first-child {
+    flex: 2;
+}
+
+.fila:first-child img:last-child {
+    flex: 3;
+}
+
+.fila:last-child img:first-child {
+    flex: 3;
+}
+
+.fila:last-child img:last-child {
+    flex: 2;
+}
+
+/* Pàgina de serveis */
+
+.serveis {
+    padding: 15px 40px;
+}
+
+.fila-servei {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 15px;
+}
+
+.requadre {
+    flex: 3;
+    background-color: #fff5f5;
+    border-radius: 22px;
+    padding: 15px;
+    color: #155a94;
+    font-family: 'League Spartan', sans-serif;
+    font-size: 22px;
+}
+
+.requadre p {
+    margin: 0;
+}
+
+.requadre h2 {
+    font-size: 22px;
+    color: #155a94;
+    margin: 0;
+    font-weight: normal;
+}
+
+.requadre h3 {
+    color: #b94a4a;
+    margin-top: 0;
+}
+
+.requadre ul {
+    line-height: 25px;
+    margin-top: 15px;
+    margin-bottom: 0;
+}
+
+.requadre.gran {
+    flex: 3;
+}
+
+.foto-servei {
+    width: 320px;
+}
+
+.foto-servei img {
+    display: block;
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 22px;
+}
+
+.fila-servei:first-of-type .foto-servei {
+    width: 450px;
+}
+
+.fila-servei:last-child .foto-servei {
+    width: 380px;
+}
+
+.fila-servei:last-child img {
+    object-position: center 30%;
+}
+
+/* Pàgina d'events */
+
+.events {
+    padding: 15px 40px;
+}
+
+.llista-events {
+    display: flex;
+    gap: 25px;
+}
+
+.event {
+    flex: 1;
+    min-width: 0;
+    background-color: #fff5f5;
+    border-radius: 22px;
+    padding: 20px;
+    color: #155a94;
+    font-family: 'League Spartan', sans-serif;
+    font-size: 22px;
+}
+
+.event img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 22px;
+}
+
+.event h2 {
+    color: #b94a4a;
+    font-size: 28px;
+    margin: 20px 0 15px 0;
+}
+
+.event ul {
+    line-height: 30px;
+}
+
+/* Pàgina de contacte */
+
+.contacte {
+    padding: 15px 40px;
+}
+
+.contingut-contacte {
+    display: flex;
+    gap: 25px;
+}
+
+.formulari {
+    flex: 1;
+    min-width: 0;
+    background-color: #fff5f5;
+    border-radius: 22px;
+    padding: 25px;
+    font-family: 'League Spartan', sans-serif;
+    color: #155a94;
+    font-size: 20px;
+}
+
+.formulari h2 {
+    color: #b94a4a;
+    font-size: 25px;
+    margin: 0 0 20px 0;
+}
+
+.formulari form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.formulari input {
+    border: 1px solid #e29595;
+    border-radius: 10px;
+    padding: 8px;
+    font-size: 18px;
+    font-family: 'League Spartan', sans-serif;
+}
+
+.formulari textarea {
+    border: 1px solid #e29595;
+    border-radius: 10px;
+    padding: 8px;
+    height: 60px;
+    font-size: 18px;
+    font-family: 'League Spartan', sans-serif;
+}
+
+.formulari button {
+    background-color: #ffc9c9;
+    color: #155a94;
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    font-family: 'League Spartan', sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.consentiment {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.consentiment a {
+    color: #155a94;
+}
+
+.avis-formulari {
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+.altres-contactes {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.contacte-requadre {
+    flex: 1;
+    background-color: #fff5f5;
+    border-radius: 22px;
+    padding: 25px;
+    font-family: 'League Spartan', sans-serif;
+}
+
+.contacte-requadre h2 {
+    color: #b94a4a;
+    font-size: 28px;
+    margin: 0;
+}
+
+.contacte-requadre p {
+    color: #155a94;
+    font-size: 30px;
+    text-align: center;
+}
+
+/* Pàgina sobre nosaltres */
+
+.nosaltres {
+    padding: 15px 40px;
+}
+
+.presentacio {
+    display: flex;
+    gap: 25px;
+}
+
+.presentacio h2 {
+    color: #b94a4a;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.presentacio p {
+    margin-bottom: 15px;
+    line-height: 28px;
+}
+
+.foto-nosaltres {
+    flex: 2;
+    min-width: 0;
+}
+
+.foto-nosaltres img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 22px;
+}
+
+.valors h2 {
+    margin: 25px 0 15px 0;
+    font-size: 28px;
+}
+
+.fila-valors {
+    display: flex;
+    gap: 25px;
+}
+
+.fila-valors p {
+    line-height: 25px;
+}
+
+/* Pàgina de preus */
+
+.preus {
+    padding: 15px 40px;
+}
+
+.preus table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 20px;
+}
+
+.preus caption {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.preus th {
+    background-color: #ffc9c9;
+    border: 1px solid #e29595;
+    padding: 15px;
+    text-align: left;
+}
+
+.preus td {
+    border: 1px solid #e29595;
+    padding: 15px;
+}
+
+.preus tbody th {
+    background-color: #fff5f5;
+}
+
+.preus p {
+    font-size: 18px;
+    line-height: 25px;
+}
+
+.boto {
+    display: inline-block;
+    background-color: #ffc9c9;
+    color: #155a94;
+    border-radius: 10px;
+    padding: 15px;
+    margin-top: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Pàgina de privadesa */
+
+.privadesa {
+    padding: 15px 40px;
+}
+
+.privadesa section {
+    margin-bottom: 25px;
+}
+
+.privadesa h2 {
+    color: #b94a4a;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.privadesa p {
+    font-size: 20px;
+    line-height: 28px;
+    margin-bottom: 10px;
+}
+
+.privadesa a {
+    color: #155a94;
+}
+
+/* Responsive per a tauletes */
+
+@media (max-width: 1100px) {
+
+    nav ul {
+        gap: 20px;
+        margin-left: 15px;
+    }
+
+    .principal {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .text-inici {
+        width: 100%;
+    }
+
+    .galeria {
+        width: 100%;
+    }
+
+    .foto-servei {
+        width: 250px;
+    }
+
+    .fila-servei:first-of-type .foto-servei {
+        width: 300px;
+    }
+
+    .fila-servei:last-child .foto-servei {
+        width: 280px;
+    }
+
+    .presentacio {
+        flex-direction: column;
+    }
+
+}
+
+/* Responsive per a mòbils */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 15px;
+        margin: 10px;
+        font-size: 14px;
+    }
+
+    nav img {
+        width: 65px;
+        height: 65px;
+    }
+
+    body h1 {
+        font-size: 32px;
+    }
+
+    body h2 {
+        font-size: 28px;
+        margin-left: 0;
+    }
+
+    .titol-inici {
+        font-size: 40px;
+        margin-left: 0;
+    }
+
+    .logo-gemma {
+        margin-left: 0;
+    }
+
+    .indexao {
+        margin-left: 0;
+        font-size: 22px;
+    }
+
+    .galeria img {
+        height: 140px;
+    }
+
+    .serveis {
+        padding: 15px;
+    }
+
+    .events {
+        padding: 15px;
+    }
+
+    .contacte {
+        padding: 15px;
+    }
+
+    .nosaltres {
+        padding: 15px;
+    }
+
+    .preus {
+        padding: 15px;
+    }
+
+    .privadesa {
+        padding: 15px;
+    }
+
+    .fila-servei {
+        flex-direction: column;
+    }
+
+    .foto-servei {
+        width: 100%;
+    }
+
+    .fila-servei:first-of-type .foto-servei {
+        width: 100%;
+    }
+
+    .fila-servei:last-child .foto-servei {
+        width: 100%;
+    }
+
+    .foto-servei img {
+        height: 200px;
+    }
+
+    .llista-events {
+        flex-direction: column;
+    }
+
+    .contingut-contacte {
+        flex-direction: column;
+    }
+
+    .fila-valors {
+        flex-direction: column;
+    }
+
+    .foto-nosaltres img {
+        height: 220px;
+    }
+
+    .preus table {
+        font-size: 14px;
+    }
+
+    .preus th {
+        padding: 5px;
+    }
+
+    .preus td {
+        padding: 5px;
+    }
+
+    .contacte-requadre p {
+        font-size: 22px;
+    }
+
+    footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .direcc p {
+        text-align: center;
+    }
+
+}
+
+header nav ul li:hover{
+    color:#529de4
+}
